@@ -1,4 +1,6 @@
 # Balancer API
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fbackend.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fbackend?ref=badge_shield)
+
 
 Welcome to Balancer's API. This guide will help you get started with using the API and accessing the data locked in Balancer's contracts.
 
@@ -203,3 +205,7 @@ To contribute, branch from `v3-canary` (which is our development branch) and ope
 ### Database Updates
 
 If you make any changes to the database schema be sure to run `yarn prisma migrate dev --name <change_name>` which will create a new file in `prisma/migrations` that contains all the database changes you've made as an SQL update script.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fbackend.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fbackend?ref=badge_large)
